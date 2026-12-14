@@ -1,9 +1,10 @@
 {
   "name": "@moxie-design/web-components",
   "version": "0.0.1",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "build": "node ./bin/build.js",
+    "build": "tsdown",
     "storybook": "storybook dev -p 6006",
     "storybook:build": "storybook build -o ../../dist/storybooks/moxie-web-components"
   },
@@ -14,12 +15,7 @@
     "lit": "^3.3.3"
   },
   "devDependencies": {
-    "@rollup/plugin-commonjs": "^29.1.2",
-    "@rollup/plugin-node-resolve": "^16.1.0",
-    "@rollup/plugin-terser": "^1.1.0",
-    "@rollup/plugin-typescript": "^12.4.0",
     "@storybook/web-components": "^11.0.5",
-    "@storybook/web-components-vite": "^11.0.5",
-    "rollup": "^4.71.0"
+    "@storybook/web-components-vite": "^11.0.5"
   }
 }

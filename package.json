@@ -7,6 +7,7 @@
   "scripts": {
     "build:all": "npm run build -w @moxie-design/styles -w @moxie-design/react -w @moxie-design/web-components --if-present",
     "build:react": "npm run build -w @moxie-design/react",
+    "build:web-components": "npm run build -w @moxie-design/web-components",
     "format": "prettier --config config/prettier/prettier.config.js --ignore-path config/prettier/.prettierignore --write .",
     "lint": "eslint --config config/eslint/eslint.config.js . --ext .js,.ts,.tsx",
     "lint:fix": "eslint --config config/eslint/eslint.config.js . --ext .js,.ts,.tsx --fix"
@@ -20,8 +21,8 @@
     "prettier": "^3.10.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "rollup": "^4.71.0",
     "storybook": "^11.0.5",
+    "tsdown": "^0.23.10",
     "typescript": "^6.0.3",
     "vite": "^8.4.3"
   }
