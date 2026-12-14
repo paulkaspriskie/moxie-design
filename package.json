@@ -1,11 +1,6 @@
 {
   "name": "moxie-design",
   "version": "0.1.0",
-  "description": "",
-  "main": "index.js",
-  "directories": {
-    "doc": "docs"
-  },
   "workspaces": [
     "packages/*"
   ],
@@ -15,23 +10,18 @@
     "lint": "eslint --config config/eslint/eslint.config.js . --ext .js,.ts,.tsx",
     "lint:fix": "eslint --config config/eslint/eslint.config.js . --ext .js,.ts,.tsx --fix"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/paulkaspriskie/moxie-design.git"
-  },
-  "author": "Paul Kaspriskie",
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/paulkaspriskie/moxie-design/issues"
-  },
-  "homepage": "https://github.com/paulkaspriskie/moxie-design#readme",
   "devDependencies": {
+    "@storybook/addon-docs": "^11.0.5",
+    "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
     "prettier": "^3.10.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "typescript": "^6.0.3"
+    "rollup": "^4.71.0",
+    "storybook": "^11.0.5",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.3"
   }
 }

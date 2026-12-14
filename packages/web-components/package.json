@@ -14,10 +14,7 @@
     "lit": "^3.3.3"
   },
   "devDependencies": {
-    "@storybook/addon-docs": "^11.0.5",
     "@storybook/web-components": "^11.0.5",
-    "@storybook/web-components-vite": "^11.0.5",
-    "rollup": "^4.71.0",
-    "storybook": "^11.0.5"
+    "@storybook/web-components-vite": "^11.0.5"
   }
 }
