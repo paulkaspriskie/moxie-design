@@ -5,7 +5,7 @@
   "module": "./dist/moxie-react/dist/index.esm.js",
   "types": "./dist/moxie-react/dist/index.d.ts",
   "scripts": {
-    "build": "node ./bin/build.js",
+    "build": "tsdown",
     "storybook": "storybook dev -p 6006",
     "storybook:build": "storybook build -o ../../dist/storybooks/moxie-react"
   },
@@ -19,17 +19,9 @@
     "@moxie-design/styles": "^0.0.1"
   },
   "devDependencies": {
-    "@babel/core": "^7.0.0",
-    "@babel/preset-env": "^7.0.0",
-    "@babel/preset-react": "^7.0.0",
-    "@babel/preset-typescript": "^7.0.0",
-    "@rollup/plugin-babel": "^7.2.1",
-    "@rollup/plugin-commonjs": "^29.1.2",
-    "@rollup/plugin-node-resolve": "^16.1.0",
-    "@rollup/plugin-terser": "^1.1.0",
-    "@rollup/plugin-typescript": "^12.4.0",
     "@storybook/react": "^11.0.5",
     "@storybook/react-vite": "^11.0.5",
+    "tsdown": "^0.23.10",
     "tslib": "^2.9.1"
   }
 }

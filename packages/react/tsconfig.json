@@ -6,6 +6,7 @@
     "noEmit": true
   },
   "include": [
+    "tsdown.config.ts",
     ".storybook/**/*.ts",
     "src/**/*.ts",
     "src/**/*.tsx"

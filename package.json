@@ -5,7 +5,8 @@
     "packages/*"
   ],
   "scripts": {
-    "build": "npm run build -w @moxie-design/styles -w @moxie-design/react -w @moxie-design/web-components --if-present",
+    "build:all": "npm run build -w @moxie-design/styles -w @moxie-design/react -w @moxie-design/web-components --if-present",
+    "build:react": "npm run build -w @moxie-design/react",
     "format": "prettier --config config/prettier/prettier.config.js --ignore-path config/prettier/.prettierignore --write .",
     "lint": "eslint --config config/eslint/eslint.config.js . --ext .js,.ts,.tsx",
     "lint:fix": "eslint --config config/eslint/eslint.config.js . --ext .js,.ts,.tsx --fix"
