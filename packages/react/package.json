@@ -21,7 +21,6 @@
   },
   "devDependencies": {
     "@storybook/react": "^11.0.5",
-    "@storybook/react-vite": "^11.0.5",
-    "tslib": "^2.9.1"
+    "@storybook/react-vite": "^11.0.5"
   }
 }
