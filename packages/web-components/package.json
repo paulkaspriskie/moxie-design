@@ -11,13 +11,13 @@
   "license": "MIT",
   "dependencies": {
     "@moxie-design/styles": "^0.0.1",
-    "lit": "^3.3.1"
+    "lit": "^3.3.3"
   },
   "devDependencies": {
-    "@storybook/addon-essentials": "^8.6.14",
-    "@storybook/web-components": "^8.6.14",
-    "@storybook/web-components-vite": "^8.6.14",
-    "rollup": "^4.52.3",
-    "storybook": "^8.6.14"
+    "@storybook/addon-docs": "^11.0.5",
+    "@storybook/web-components": "^11.0.5",
+    "@storybook/web-components-vite": "^11.0.5",
+    "rollup": "^4.71.0",
+    "storybook": "^11.0.5"
   }
 }

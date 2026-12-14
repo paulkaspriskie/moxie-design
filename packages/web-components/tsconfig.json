@@ -5,5 +5,11 @@
     "experimentalDecorators": true,
     "useDefineForClassFields": true,
     "importHelpers": false
-  }
+  },
+  "include": [
+    ".storybook/**/*.ts",
+    "src/**/*.ts",
+    "src/**/*.tsx"
+  ],
+  "exclude": ["node_modules", "dist"]
 }
