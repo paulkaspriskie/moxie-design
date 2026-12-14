@@ -4,7 +4,7 @@ const config: UserConfig = {
   entry: ['src/index.ts'],
   platform: 'neutral',
   format: ['esm'],
-  outDir: '../../dist/moxie-web-components',
+  outDir: 'dist',
   dts: true,
   sourcemap: true,
   minify: true,

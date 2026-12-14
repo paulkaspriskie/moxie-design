@@ -5,7 +5,7 @@ const postcss = require("postcss");
 const cssnano = require("cssnano");
 
 const inputFile = path.resolve(__dirname, "../src/css/index.css");
-const outputDir = path.resolve(__dirname, "../../../dist/moxie-styles");
+const outputDir = path.resolve(__dirname, "../dist");
 const outputFile = path.join(outputDir, "index.css");
 
 if (!fs.existsSync(outputDir)) {

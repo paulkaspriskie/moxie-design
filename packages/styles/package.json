@@ -1,7 +1,15 @@
 {
   "name": "@moxie-design/styles",
   "version": "0.0.1",
-  "main": "index.js",
+  "style": "./dist/index.css",
+  "exports": {
+    ".": "./dist/index.css",
+    "./*": "./dist/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "node ./bin/build-css.js",
     "storybook": "storybook dev -p 6006",
