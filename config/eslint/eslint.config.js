@@ -42,7 +42,7 @@ module.exports = defineConfig([
   // Build scripts, tooling config and shared utilities run in Node.
   {
     files: [
-      'config/**/*.js',
+      'config/**/*.{js,ts}',
       'utilities/**/*.js',
       'packages/*/bin/**/*.js',
       'packages/*/postcss.config.js',

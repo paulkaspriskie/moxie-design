@@ -7,7 +7,9 @@ const config: StorybookConfig = {
     name: '@storybook/html-vite',
     options: {},
   },
-  staticDirs: ['../src'],
+  core: {
+    disableTelemetry: true,
+  },
 };
 
 export default config;

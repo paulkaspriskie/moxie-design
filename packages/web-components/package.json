@@ -17,7 +17,7 @@
   ],
   "scripts": {
     "build": "tsdown",
-    "storybook": "storybook dev -p 6006",
+    "storybook": "storybook dev -p 6008",
     "storybook:build": "storybook build -o ../../dist/storybooks/moxie-web-components"
   },
   "author": "Paul Kaspriskie",
