@@ -1,4 +1,7 @@
-body,
-html {
-  margin: 0;
-}
+/*
+ * Full stylesheet: design tokens, base styles and every component.
+ * Each file is also published on its own (see bin/build-css.js).
+ */
+@import './tokens.css';
+@import './base.css';
+@import './components/button.css';

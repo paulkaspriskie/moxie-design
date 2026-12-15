@@ -1,1 +1,1 @@
-console.log('hello');
+export { MdsButton } from './components/button/button';

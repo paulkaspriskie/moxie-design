@@ -80,6 +80,10 @@ Moxie CSS uses [BEM naming conventions](https://getbem.com/naming/) with the add
 
 **_Syntax:_** `<prefix>-<component-name>[__<element>][--<modifier>]`
 
+All design system classes use the `mds` prefix (Moxie Design System), which also
+matches the custom element tag prefix (`<mds-button>`). Design tokens use the same
+prefix as CSS custom properties: `--mds-color-primary`.
+
 ### Application Container
 
 ```css
@@ -91,7 +95,7 @@ Moxie CSS uses [BEM naming conventions](https://getbem.com/naming/) with the add
 ### Component
 
 ```css
-.component-form-item {
+.mds-form-item {
     // do stuff.
 }
 ```
@@ -99,7 +103,7 @@ Moxie CSS uses [BEM naming conventions](https://getbem.com/naming/) with the add
 ### Component with element
 
 ```css
-.component-form-item__head {
+.mds-form-item__head {
     // do stuff.
 }
 ```
@@ -107,7 +111,7 @@ Moxie CSS uses [BEM naming conventions](https://getbem.com/naming/) with the add
 ### Component with Modifier
 
 ```css
-.component-form-item--inline {
+.mds-form-item--inline {
     // do stuff.
 }
 ```
@@ -115,16 +119,43 @@ Moxie CSS uses [BEM naming conventions](https://getbem.com/naming/) with the add
 ### Component with state
 
 ```css
-.component-drawer--is-open {
+.mds-drawer--is-open {
 }
 
-.component-drawer--is-closed {
+.mds-drawer--is-closed {
 }
 
-.component-drawer--is-disabled {
+.mds-drawer--is-disabled {
 }
 ```
 
 <br/>
 
+<br/>
+
 ---
+
+<br/>
+
+## Nesting
+
+Styles are compiled with [postcss-nested](https://github.com/postcss/postcss-nested),
+which supports Sass-style nesting, including `&` concatenation for BEM elements and
+modifiers (native CSS nesting does not support concatenation).
+
+```css
+.mds-button {
+  display: inline-flex;
+
+  &:hover {
+    background: var(--mds-color-primary-hover);
+  }
+
+  &--secondary {
+    background: transparent;
+  }
+}
+```
+
+- Nest pseudo-classes (`&:hover`), elements (`&__icon`) and modifiers (`&--secondary`) inside their block.
+- Keep nesting shallow: avoid going more than two levels deep.

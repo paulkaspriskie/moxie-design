@@ -1,0 +1,24 @@
+/*
+ * Design tokens. Placeholder values to prove out the pipeline.
+ *
+ * Tokens are CSS custom properties so they also reach into the shadow DOM of
+ * the web components. Load this file (or index.css) globally in every app.
+ */
+:root {
+  /* Color */
+  --mds-color-primary: #0f62fe;
+  --mds-color-primary-hover: #0050e6;
+  --mds-color-on-primary: #fff;
+  --mds-color-focus: #0f62fe;
+
+  /* Spacing */
+  --mds-space-2: 0.5rem;
+  --mds-space-4: 1rem;
+
+  /* Shape */
+  --mds-radius-md: 0.25rem;
+
+  /* Type */
+  --mds-font-family: system-ui, sans-serif;
+  --mds-font-size-md: 1rem;
+}

@@ -45,6 +45,7 @@ module.exports = defineConfig([
       'config/**/*.js',
       'utilities/**/*.js',
       'packages/*/bin/**/*.js',
+      'packages/*/postcss.config.js',
       'packages/*/.storybook/**/*.ts',
       'packages/*/tsdown.config.ts',
     ],
@@ -55,11 +56,7 @@ module.exports = defineConfig([
 
   // These files are CommonJS (no "type": "module" in their package.json).
   {
-    files: [
-      'config/**/*.js',
-      'utilities/**/*.js',
-      'packages/styles/bin/**/*.js',
-    ],
+    files: ['config/**/*.js', 'utilities/**/*.js'],
     languageOptions: {
       sourceType: 'commonjs',
     },

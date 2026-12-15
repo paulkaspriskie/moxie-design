@@ -1,0 +1,48 @@
+.mds-button {
+  /* Display & Box Model */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: var(--mds-radius-md);
+  padding: var(--mds-space-2) var(--mds-space-4);
+
+  /* Color */
+  background: var(--mds-color-primary);
+  color: var(--mds-color-on-primary);
+
+  /* Text */
+  font-family: var(--mds-font-family);
+  font-size: var(--mds-font-size-md);
+  line-height: 1.5;
+
+  /* other */
+  cursor: pointer;
+
+  &:hover {
+    background: var(--mds-color-primary-hover);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--mds-color-focus);
+    outline-offset: 2px;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &--secondary {
+    border-color: var(--mds-color-primary);
+    background: transparent;
+    color: var(--mds-color-primary);
+
+    &:hover {
+      background: var(--mds-color-primary);
+      color: var(--mds-color-on-primary);
+    }
+  }
+}
