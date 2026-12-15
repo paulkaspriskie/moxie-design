@@ -3,7 +3,7 @@
   "compilerOptions": {
     "jsx": "preserve",
     "experimentalDecorators": true,
-    "useDefineForClassFields": true,
+    "useDefineForClassFields": false,
     "importHelpers": false
   },
   "include": [
