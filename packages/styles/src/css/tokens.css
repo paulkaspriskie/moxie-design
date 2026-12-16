@@ -10,15 +10,19 @@
   --mds-color-primary-hover: #0050e6;
   --mds-color-on-primary: #fff;
   --mds-color-focus: #0f62fe;
+  --mds-color-border: #e0e0e0;
 
   /* Spacing */
   --mds-space-2: 0.5rem;
+  --mds-space-3: 0.75rem;
   --mds-space-4: 1rem;
 
   /* Shape */
   --mds-radius-md: 0.25rem;
+  --mds-radius-full: 999px;
 
   /* Type */
   --mds-font-family: system-ui, sans-serif;
+  --mds-font-size-sm: 0.75rem;
   --mds-font-size-md: 1rem;
 }
