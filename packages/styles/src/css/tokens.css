@@ -11,6 +11,8 @@
   --mds-color-on-primary: #fff;
   --mds-color-focus: #0f62fe;
   --mds-color-border: #e0e0e0;
+  --mds-color-border-strong: #8d8d8d;
+  --mds-color-text-secondary: #6f6f6f;
 
   /* Spacing */
   --mds-space-2: 0.5rem;
@@ -18,6 +20,7 @@
   --mds-space-4: 1rem;
 
   /* Shape */
+  --mds-radius-sm: 0.125rem;
   --mds-radius-md: 0.25rem;
   --mds-radius-full: 999px;
 

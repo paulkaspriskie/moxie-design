@@ -5,3 +5,9 @@ export type {
   PercentBarProps,
   PercentBarSegment,
 } from './components/percent-bar/PercentBar';
+export { BarGraph } from './components/bar-graph/BarGraph';
+export type {
+  BarGraphProps,
+  BarGraphDataset,
+  BarGraphOrientation,
+} from './components/bar-graph/BarGraph';
