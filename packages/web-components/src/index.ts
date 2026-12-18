@@ -6,3 +6,4 @@ export type {
   BarGraphDataset,
   BarGraphOrientation,
 } from './components/bar-graph/bar-graph';
+export { MdsLoader } from './components/loader/loader';

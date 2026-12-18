@@ -1,0 +1,53 @@
+/*
+ * Three pulsing dots. The dots use currentColor, so a loader takes the text
+ * color of wherever it is placed (inside a button, a card, etc.).
+ */
+.mds-loader {
+  /* Display & Box Model */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Fills its container and centers the dots, for loading a whole section. */
+  &--centered {
+    /* Display & Box Model */
+    display: flex;
+    width: 100%;
+    min-height: var(--mds-loader-min-height, 300px);
+
+    /* Color */
+    color: var(--mds-color-text-primary);
+  }
+
+  &__icon {
+    /* Display & Box Model */
+    display: block;
+  }
+
+  &__dot {
+    /* Color */
+    fill: currentColor;
+
+    /* other */
+    animation: mds-loader-pulse 0.8s linear infinite;
+
+    &:nth-child(2) {
+      animation-delay: -0.65s;
+    }
+
+    &:nth-child(3) {
+      animation-delay: -0.5s;
+    }
+  }
+}
+
+@keyframes mds-loader-pulse {
+  46.875% {
+    r: 0.2px;
+  }
+
+  93.75%,
+  100% {
+    r: 3px;
+  }
+}
