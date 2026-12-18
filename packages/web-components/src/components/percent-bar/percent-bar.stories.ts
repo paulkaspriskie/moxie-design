@@ -1,10 +1,8 @@
 import type { Meta, StoryObj } from '@storybook/web-components-vite';
 import { html } from 'lit';
 import './percent-bar';
-import type { PercentBarSegment } from './percent-bar';
 
 interface PercentBarArgs {
-  segments: PercentBarSegment[];
   height: number;
   showLabels: boolean;
 }
@@ -12,21 +10,29 @@ interface PercentBarArgs {
 const meta: Meta<PercentBarArgs> = {
   title: 'Components/PercentBar',
   component: 'mds-percent-bar',
+  subcomponents: { PercentBarSegment: 'mds-percent-bar-segment' },
   args: {
-    segments: [
-      { label: 'Complete', value: 60, color: '#24a148' },
-      { label: 'In progress', value: 25, color: '#f1c21b' },
-      { label: 'Blocked', value: 15, color: '#da1e28' },
-    ],
     height: 10,
     showLabels: false,
   },
-  render: ({ segments, height, showLabels }) => html`
-    <mds-percent-bar
-      .segments=${segments}
-      height=${height}
-      ?show-labels=${showLabels}
-    ></mds-percent-bar>
+  render: ({ height, showLabels }) => html`
+    <mds-percent-bar height=${height} ?show-labels=${showLabels}>
+      <mds-percent-bar-segment
+        label="Complete"
+        value="60"
+        color="#24a148"
+      ></mds-percent-bar-segment>
+      <mds-percent-bar-segment
+        label="In progress"
+        value="25"
+        color="#f1c21b"
+      ></mds-percent-bar-segment>
+      <mds-percent-bar-segment
+        label="Blocked"
+        value="15"
+        color="#da1e28"
+      ></mds-percent-bar-segment>
+    </mds-percent-bar>
   `,
 };
 

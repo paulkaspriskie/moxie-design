@@ -1,9 +1,12 @@
 export { Button } from './components/button/Button';
 export type { ButtonProps } from './components/button/Button';
-export { PercentBar } from './components/percent-bar/PercentBar';
+export {
+  PercentBar,
+  PercentBarSegment,
+} from './components/percent-bar/PercentBar';
 export type {
   PercentBarProps,
-  PercentBarSegment,
+  PercentBarSegmentProps,
 } from './components/percent-bar/PercentBar';
 export { BarGraph } from './components/bar-graph/BarGraph';
 export type {

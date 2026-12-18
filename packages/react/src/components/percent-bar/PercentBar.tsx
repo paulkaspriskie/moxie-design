@@ -1,25 +1,42 @@
-export interface PercentBarSegment {
+import { Children, isValidElement, type ReactNode } from 'react';
+
+export interface PercentBarSegmentProps {
   label: string;
   value: number;
   color: string;
 }
 
+/**
+ * One segment of a `<PercentBar>`. It renders nothing itself: the parent
+ * reads every segment's value to size the bar.
+ */
+export const PercentBarSegment: (props: PercentBarSegmentProps) => null = () =>
+  null;
+
 export interface PercentBarProps {
-  segments: PercentBarSegment[];
   /** Track height in pixels. */
   height?: number;
   showLabels?: boolean;
+  /** `<PercentBarSegment>` elements, as direct children. */
+  children: ReactNode;
 }
 
 /**
- * Horizontal bar split into segments sized by their share of the total.
+ * Horizontal bar split into segments sized by their share of the total,
+ * given as `<PercentBarSegment>` children.
  * Styles come from @moxie-design/styles, which the app loads globally.
  */
 export function PercentBar({
-  segments,
   height = 10,
   showLabels = false,
+  children,
 }: PercentBarProps) {
+  const segments = Children.toArray(children).flatMap((child) =>
+    isValidElement<PercentBarSegmentProps>(child) &&
+    child.type === PercentBarSegment
+      ? [child.props]
+      : []
+  );
   const total = segments.reduce((sum, segment) => sum + segment.value, 0);
 
   if (total <= 0) {
