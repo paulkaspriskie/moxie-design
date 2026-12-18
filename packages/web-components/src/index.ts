@@ -7,3 +7,5 @@ export type {
   BarGraphOrientation,
 } from './components/bar-graph/bar-graph';
 export { MdsLoader } from './components/loader/loader';
+export { MdsSegment } from './components/segmented-control/segment';
+export { MdsSegmentedControl } from './components/segmented-control/segmented-control';

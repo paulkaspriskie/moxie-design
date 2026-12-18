@@ -1,0 +1,93 @@
+/*
+ * A row of mutually exclusive options. Each segment is a visually hidden
+ * native radio input plus a styled label, so keyboard and screen reader
+ * behavior come from the browser.
+ */
+.mds-segmented-control {
+  /* Display & Box Model */
+  display: inline-flex;
+  box-sizing: border-box;
+  gap: 0.125rem;
+  border: 1px solid var(--mds-color-border);
+  border-radius: var(--mds-radius-md);
+  padding: 0.125rem;
+
+  /* Color */
+  background: var(--mds-color-surface-subtle);
+
+  /* Text */
+  font-family: var(--mds-font-family);
+  font-size: 0.875rem;
+  line-height: 1.5;
+
+  &__option {
+    /* Positioning */
+    position: relative;
+
+    /* Display & Box Model */
+    display: flex;
+  }
+
+  /* Visually hidden, but still focusable and announced. */
+  &__input {
+    /* Positioning */
+    position: absolute;
+
+    /* Display & Box Model */
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+    clip-path: inset(50%);
+  }
+
+  &__label {
+    /* Display & Box Model */
+    display: block;
+    border-radius: calc(var(--mds-radius-md) - 0.125rem);
+    padding: 0.25rem var(--mds-space-3);
+
+    /* Color */
+    color: var(--mds-color-text-secondary);
+
+    /* Text */
+    font-weight: 500;
+    white-space: nowrap;
+
+    /* other */
+    cursor: pointer;
+    transition:
+      background-color 150ms ease,
+      color 150ms ease;
+
+    @media (prefers-reduced-motion: reduce) {
+      transition: none;
+    }
+  }
+
+  &__input:not(:disabled) + &__label:hover {
+    /* Color */
+    color: var(--mds-color-text-primary);
+  }
+
+  &__input:checked + &__label {
+    /* Color */
+    background: var(--mds-color-surface);
+    box-shadow: 0 1px 2px rgb(0 0 0 / 15%);
+    color: var(--mds-color-text-primary);
+  }
+
+  &__input:focus-visible + &__label {
+    /* Display & Box Model */
+    outline: 2px solid var(--mds-color-focus);
+    outline-offset: 1px;
+  }
+
+  &__input:disabled + &__label {
+    /* other */
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
